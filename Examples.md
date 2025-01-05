@@ -1,7 +1,7 @@
 ## Setup a pipeline
 
 The following is an example of how to setup a field with the payload and then to make the http call to the external service.
-`
+```
 PUT _ingest/pipeline/search-knowledge@custom
 {
     "description": "Adds call to NER for Inference",
@@ -23,6 +23,6 @@ PUT _ingest/pipeline/search-knowledge@custom
       }
     ]
   }
-`
+```
 
 This will result in the output of the call from to be added to a field called ner.
