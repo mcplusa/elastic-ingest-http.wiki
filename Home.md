@@ -4,8 +4,8 @@ This wiki is the main documentation source for developers working with (or contr
 
 ## Tutorials and Documentation
 
-[Examples](https://github.com/mcplusa/elastic-ingest-http/wiki/Examples) for how to configure.
-[Installation](https://github.com/mcplusa/elastic-ingest-http/wiki/Installation) for how to install.
+* [Examples](https://github.com/mcplusa/elastic-ingest-http/wiki/Examples) for how to configure.
+* [Installation](https://github.com/mcplusa/elastic-ingest-http/wiki/Installation) for how to install.
 
 ## Questions or need help?
 Reach out to [MC+A](https://mcplusa.com) for commercial support or raise an issue.
